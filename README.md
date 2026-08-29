@@ -1,10 +1,10 @@
-# Hi, I'm Rebeka! 👋
+# Hi, I'm Rebeka ✦
 
-I'm an IT and systems-focused professional with an **Associate of Applied Science in Programming and Systems Analysis**, currently pursuing my **Bachelor's degree in Information Technology at Phoenix College**.
+I’m passionate about technology, problem-solving, and building things with code. I enjoy learning new technologies, taking on new challenges, and turning ideas into working projects.
 
-I'm interested in **business analysis, AI, automation, software engineering, data, and business systems**. I enjoy understanding how things work, solving problems, and building practical solutions with technology.
+Here, you’ll find projects I’ve created while exploring software development, data, AI, and automation.
 
-I'm currently building projects that combine **technology, data, AI, and business problem-solving**.
+Thanks for stopping by! 🚀
 
 ## 🔗 Connect With Me
 
