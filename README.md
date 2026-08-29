@@ -1,54 +1,12 @@
 # Hi, I'm Rebeka! 👋
 
-I'm a **Programming & Systems Analysis graduate** interested in software development, databases, data analysis, and IT solutions. I enjoy building projects that strengthen my skills in programming, SQL, automation, and problem-solving.
+I'm an IT and systems-focused professional with an **Associate of Applied Science in Programming and Systems Analysis**, currently pursuing my **Bachelor's degree in Information Technology at Phoenix College**.
 
-## 🛠️ Skills & Technologies
+I'm interested in **business analysis, AI, automation, software engineering, data, and business systems**. I enjoy understanding how things work, solving problems, and building practical solutions with technology.
 
-**Languages**
-- Python
-- Java
-- SQL
-- JavaScript
-- C#
-- HTML/CSS
-- Swift
-- Visual Basic
+I'm currently building projects that combine **technology, data, AI, and business problem-solving**.
 
-**Tools & Technologies**
-- MySQL
-- Visual Studio Code
-- Jira
-- Microsoft Office 365
-- Red Hat Enterprise Linux
-- Windows
-- macOS
-- VirtualBox
-- Parallels
+## 🔗 Connect With Me
 
-## 📚 Interests
-
-- Software Development
-- SQL & Databases
-- Data Analysis
-- Quality Assurance & Testing
-- Automation
-- Technical Support
-- Cybersecurity Fundamentals
-
-## 🌱 Currently Learning
-
-- Advanced SQL
-- Data Visualization
-- Python Automation
-- Cloud Technologies
-
-## 📫 Connect With Me
-
-- LinkedIn: www.linkedin.com/in/rebeka-nyambati-180916299
-- Email: rebekanyambati1@gmail.com
-
-## 🎮 Outside of Tech
-- 🏈 Following sports
-- 🎮 Playing video games
-- 🎵 Listening to music
-- 🎬 Watching movies
+* [LinkedIn](https://www.linkedin.com/in/rebeka-nyambati-180916299)
+* [Email](mailto:rebekanyambati1@gmail.com)
